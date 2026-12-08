@@ -1,0 +1,14 @@
+# Temporary files
+*.tmp
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+
+# Backup files
+*.bak
+*.old

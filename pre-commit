@@ -1,0 +1,19 @@
+```bash
+#!/bin/sh
+
+echo "================================"
+echo "   Running Unit Tests..."
+echo "================================"
+
+./run_tests.sh
+
+if [ $? -ne 0 ]; then
+    echo "ERROR: Unit tests failed!"
+    echo "Commit rejected."
+    exit 1
+fi
+
+echo "All tests passed!"
+echo "Commit allowed."
+exit 0
+```
